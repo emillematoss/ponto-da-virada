@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import emillePhoto from "@/assets/emille-matos.jpg.asset.json";
+import bussolaPhoto from "@/assets/bussola-dourada.png.asset.json";
 import { ArrowDown, ArrowRight, Check, Clock3, Compass, FileText, Heart, Sparkles, Target } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -83,7 +85,6 @@ function Index() {
         </div>
         <div className="pv-portal" aria-label="Mulher caminhando em direção a um portal iluminado, simbolizando o início de uma nova jornada.">
           <img src="/ponto-de-virada-jornada.png" alt="Mulher de costas caminhando em direção a um portal dourado iluminado." />
-          <div className="pv-portal-caption">UM NOVO OLHAR<br /><b>COMEÇA EM VOCÊ</b></div>
         </div>
         <a href="#identificacao" className="pv-scroll" aria-label="Rolar para conhecer"><ArrowDown size={17} /></a>
       </section>
@@ -167,7 +168,7 @@ function Index() {
       </section>
 
       <section className="pv-about">
-        <div className="pv-about-photo"><img src="/emille-matos-original.jpg" alt="Êmille Matos, mentora comportamental." /></div>
+        <div className="pv-about-photo"><img src={emillePhoto.url} alt="Êmille Matos, mentora comportamental." /></div>
         <div className="pv-about-content">
           <p className="pv-eyebrow pv-eyebrow-light">QUEM VAI CONDUZIR SUA EXPERIÊNCIA</p>
           <h2>Prazer, sou Êmille Matos.</h2>
@@ -202,7 +203,7 @@ function Index() {
       </section>
 
       <section className="pv-bonus">
-        <div className="pv-bonus-art"><img src="/bussola-2027.png" alt="Detalhe de uma bússola dourada sobre fundo bordô." /></div>
+        <div className="pv-bonus-art"><img src={bussolaPhoto.url} alt="Detalhe de uma bússola dourada sobre fundo bordô." /></div>
         <div>
           <p className="pv-eyebrow pv-eyebrow-light">BÔNUS ESPECIAL DE LANÇAMENTO</p>
           <h2>A<br />BÚSSOLA 2027</h2>
