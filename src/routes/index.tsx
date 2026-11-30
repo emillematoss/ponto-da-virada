@@ -32,7 +32,7 @@ const steps = [
     number: "02",
     title: "Sua análise é preparada individualmente",
     description:
-      "Eu estudo suas respostas e preparo sua análise de temperamento e um portfólio personalizado, reunindo suas principais tendências comportamentais. Esse material é construído a partir do que você compartilha, não é uma resposta genérica ou um resultado automático.",
+      "Eu estudo suas respostas e preparo sua análise de temperamento e o Mapa da Sua História: um portfólio personalizado que organiza acontecimentos importantes da sua trajetória e relaciona essas informações às características e tendências comportamentais identificadas. Esse material é construído a partir do que você compartilha, não é uma resposta genérica ou um resultado automático.",
   },
   {
     number: "03",
