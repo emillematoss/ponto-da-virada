@@ -123,8 +123,8 @@ function Index() {
           </article>
           <article className="pv-feature">
             <div className="pv-feature-icon"><FileText size={22} /></div>
-            <h3>Seu portfólio personalizado</h3>
-            <p>Um material preparado para você, reunindo informações sobre seu temperamento e suas tendências.</p>
+            <h3>Mapa da Sua História</h3>
+            <p>Um portfólio comportamental personalizado, preparado a partir das suas respostas e organizado para relacionar acontecimentos importantes da sua trajetória às características e tendências identificadas.</p>
           </article>
           <article className="pv-feature">
             <div className="pv-feature-icon"><Heart size={22} /></div>
