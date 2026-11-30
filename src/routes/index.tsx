@@ -82,7 +82,7 @@ function Index() {
           </div>
         </div>
         <div className="pv-portal" aria-label="Mulher caminhando em direção a um portal iluminado, simbolizando o início de uma nova jornada.">
-          <img src="/onto-de-virada-jornada.png" alt="Mulher de costas caminhando em direção a um portal dourado iluminado." />
+          <img src="/ponto-de-virada-jornada.png" alt="Mulher de costas caminhando em direção a um portal dourado iluminado." />
           <div className="pv-portal-caption">UM NOVO OLHAR<br /><b>COMEÇA EM VOCÊ</b></div>
         </div>
         <a href="#identificacao" className="pv-scroll" aria-label="Rolar para conhecer"><ArrowDown size={17} /></a>
@@ -167,7 +167,7 @@ function Index() {
       </section>
 
       <section className="pv-about">
-        <div className="pv-about-photo"><img src="/emille-matos-q72.jpg" alt="Êmille Matos, mentora comportamental." /></div>
+        <div className="pv-about-photo"><img src="/emille-matos-original.jpg" alt="Êmille Matos, mentora comportamental." /></div>
         <div className="pv-about-content">
           <p className="pv-eyebrow pv-eyebrow-light">QUEM VAI CONDUZIR SUA EXPERIÊNCIA</p>
           <h2>Prazer, sou Êmille Matos.</h2>
@@ -202,7 +202,7 @@ function Index() {
       </section>
 
       <section className="pv-bonus">
-        <div className="pv-bonus-art"><img src="/bussola-20271.png" alt="Detalhe de uma bússola dourada sobre fundo bordô." /></div>
+        <div className="pv-bonus-art"><img src="/bussola-2027.png" alt="Detalhe de uma bússola dourada sobre fundo bordô." /></div>
         <div>
           <p className="pv-eyebrow pv-eyebrow-light">BÔNUS ESPECIAL DE LANÇAMENTO</p>
           <h2>A<br />BÚSSOLA 2027</h2>
@@ -230,7 +230,7 @@ function Index() {
             <li><Check size={17} />15 dias de acompanhamento após a sessão</li>
             <li><Check size={17} />Bônus Bússola 2027</li>
           </ul>
-          <a className="pv-button pv-button-gold pv-button-full" href="#proximo-passo">
+          <a className="pv-button pv-button-gold pv-button-full" href="#oferta" onClick={(event) => { event.preventDefault(); window.alert("O checkout ainda não foi conectado. Assim que o link oficial de pagamento for configurado, este botão levará você à inscrição."); }}>
             Quero viver meu PONTO DA VIRADA <ArrowRight size={17} />
           </a>
           <p className="pv-legal-note">Compra protegida pelo direito de arrependimento previsto no artigo 49 do Código de Defesa do Consumidor, no prazo legal de 7 dias a contar da contratação.</p>
