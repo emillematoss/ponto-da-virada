@@ -207,10 +207,10 @@
   box-shadow:0 10px 38px -12px rgba(206,165,91,.72);
 }
 .pv-button-gold:hover { filter:brightness(1.07); }
-.pv-portal {
-  background:radial-gradient(ellipse at 50% 68%,rgba(214,174,104,.3),transparent 46%),var(--pv-wine-deep);
-  border-color:rgba(220,183,119,.6);
-  box-shadow:0 0 100px rgba(198,145,75,.23),inset 0 0 60px rgba(220,183,119,.12);
+.pv-portal-visual:before {
+  content:""; position:absolute; inset:-9% -8%; z-index:-1;
+  background:radial-gradient(ellipse at 50% 55%,rgba(214,174,104,.24),transparent 62%);
+  filter:blur(30px); pointer-events:none;
 }
 .pv-dark-section,.pv-about { background:var(--pv-wine-deep); }
 .pv-process,.pv-identification,.pv-fit,.pv-offer { background:var(--pv-cream); }
@@ -268,11 +268,14 @@
 .pv-hero-note { display:flex; flex-wrap:wrap; gap:18px; margin-top:28px; color:rgba(248,239,222,.76); font-size:12px; }
 .pv-hero-note span { display:inline-flex; align-items:center; gap:6px; }
 .pv-hero-note svg { color:var(--pv-gold); }
-.pv-portal { position:relative; width:100%; max-width:510px; justify-self:end; aspect-ratio:4/5; overflow:hidden; border:1px solid rgba(220,183,119,.6); border-radius:230px 230px 8px 8px; }
-.pv-portal img { width:100%; height:100%; display:block; object-fit:cover; object-position:center center; }
-.pv-portal:after { content:""; position:absolute; inset:12px; border:1px solid rgba(238,207,148,.48); border-radius:218px 218px 0 0; pointer-events:none; }
-.pv-portal-caption { position:absolute; left:0; right:0; bottom:26px; text-align:center; color:#fff2d7; font-size:10px; letter-spacing:.22em; line-height:1.8; text-shadow:0 2px 14px #16050b; z-index:2; }
-.pv-portal-caption b { color:var(--pv-gold-soft); font-size:14px; letter-spacing:.25em; }
+.pv-portal { position:relative; width:100%; max-width:510px; justify-self:end; display:flex; flex-direction:column; align-items:center; gap:18px; }
+.pv-portal-visual { position:relative; width:100%; aspect-ratio:4/5; }
+.pv-portal-visual img { width:100%; height:100%; display:block; object-fit:cover; object-position:center center; -webkit-mask-image:radial-gradient(ellipse 84% 78% at 50% 47%,#000 58%,rgba(0,0,0,.5) 82%,transparent 97%); mask-image:radial-gradient(ellipse 84% 78% at 50% 47%,#000 58%,rgba(0,0,0,.5) 82%,transparent 97%); }
+.pv-portal-flourish { position:relative; width:1px; height:30px; background:linear-gradient(180deg,transparent,var(--pv-gold)); }
+.pv-portal-flourish:after { content:""; position:absolute; left:50%; bottom:-4px; width:6px; height:6px; transform:translateX(-50%) rotate(45deg); background:linear-gradient(135deg,var(--pv-gold-soft),var(--pv-gold)); box-shadow:0 0 12px rgba(214,174,104,.7); }
+.pv-portal-phrase { display:flex; align-items:center; gap:16px; margin:0; color:var(--pv-gold-soft); font-family:"Cormorant Garamond",Georgia,serif; font-size:clamp(18px,1.6vw,22px); letter-spacing:.13em; white-space:nowrap; }
+.pv-portal-phrase:before,.pv-portal-phrase:after { content:""; flex:0 0 auto; width:clamp(26px,6vw,62px); height:1px; background:linear-gradient(90deg,transparent,var(--pv-gold)); }
+.pv-portal-phrase:after { background:linear-gradient(270deg,transparent,var(--pv-gold)); }
 .pv-scroll { position:absolute; bottom:22px; left:50%; transform:translateX(-50%); color:var(--pv-gold); }
 .pv-section { padding:clamp(68px,8vw,112px) clamp(24px,9vw,140px); }
 .pv-section-label { margin-bottom:22px; }
@@ -365,7 +368,9 @@
  .pv-hero { display:flex; flex-direction:column; align-items:stretch; padding:54px 24px 66px; gap:34px; }
  .pv-hero h1 { font-size:clamp(39px,11vw,54px); }
  .pv-hero-copy { font-size:14px; }
- .pv-portal { width:min(100%,390px); align-self:center; aspect-ratio:4/5; }
+ .pv-portal { width:min(100%,390px); align-self:center; }
+ .pv-portal-phrase { font-size:16px; letter-spacing:.09em; gap:10px; }
+ .pv-portal-phrase:before,.pv-portal-phrase:after { width:20px; }
  .pv-scroll { display:none; }
  .pv-section,.pv-process { padding:64px 24px; }
  .pv-two-col,.pv-about { grid-template-columns:1fr; gap:24px; }
@@ -387,12 +392,6 @@
 
 
 /* Ajustes finos solicitados: enquadramento do portal e respiro do preço */
-.pv-portal img {
-  object-fit: cover;
-  object-position: 68% center;
-  transform: scale(1.16);
-  transform-origin: 68% center;
-}
 .pv-payment-note {
   font-size: 8px;
   padding: 4px 10px;
@@ -411,36 +410,6 @@
 }
 
 
-/* Refinamento visual: portal sem moldura duplicada e mensagens centrais */
-.pv-portal {
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  background: transparent;
-  overflow: hidden;
-}
-.pv-portal:after { content: none; }
-.pv-portal img {
-  object-fit: cover;
-  object-position: 80% center;
-  transform: scale(1.32);
-  transform-origin: 80% center;
-}
-.pv-portal-caption {
-  bottom: 28px;
-  color: #fff8e8;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .24em;
-  line-height: 1.9;
-  text-shadow: 0 2px 5px rgba(20,5,12,.95), 0 0 18px rgba(242,194,103,.85);
-}
-.pv-portal-caption b {
-  color: #ffe2a0;
-  font-size: 16px;
-  letter-spacing: .2em;
-  text-shadow: 0 2px 5px rgba(20,5,12,.95), 0 0 20px rgba(242,194,103,.95);
-}
 .pv-benefits .pv-two-col {
   display: block;
   max-width: 900px;
@@ -484,6 +453,5 @@
 }
 @media(max-width:640px) {
   .pv-portal { width:min(100%,390px); }
-  .pv-portal img { object-position:80% center; transform:scale(1.32); }
   .pv-benefits .pv-check-list { grid-template-columns:1fr; }
 }

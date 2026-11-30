@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import emillePhoto from "@/assets/emille-matos.jpg.asset.json";
 import bussolaPhoto from "@/assets/bussola-dourada.png.asset.json";
+import portalImage from "@/assets/mulher-portal.jpg.asset.json";
 import { ArrowDown, ArrowRight, Check, Clock3, Compass, FileText, Heart, Sparkles, Target } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -83,9 +84,13 @@ function Index() {
             <span><Check size={14} /> Com acompanhamento</span>
           </div>
         </div>
-        <div className="pv-portal" aria-label="Mulher caminhando em direção a um portal iluminado, simbolizando o início de uma nova jornada.">
-          <img src="/ponto-de-virada-jornada.png" alt="Mulher de costas caminhando em direção a um portal dourado iluminado." />
-        </div>
+        <figure className="pv-portal" aria-label="Mulher de costas caminhando por um portal dourado, simbolizando o início de uma nova jornada.">
+          <div className="pv-portal-visual">
+            <img src={portalImage.url} alt="Mulher de costas, de terno bordô, caminhando por um portal dourado iluminado." width={1024} height={1280} />
+          </div>
+          <span className="pv-portal-flourish" aria-hidden="true" />
+          <figcaption className="pv-portal-phrase">Um novo olhar começa em você</figcaption>
+        </figure>
         <a href="#identificacao" className="pv-scroll" aria-label="Rolar para conhecer"><ArrowDown size={17} /></a>
       </section>
 
