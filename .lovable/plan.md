@@ -1,12 +1,12 @@
-# Ajustes finais da página PONTO DA VIRADA
+# Ajuste das imagens: foto da Êmille e Bússola 2027
 
-A página já está pronta. Proponho fechar o que falta para ela vender:
-
-1. **Botões de compra levando ao checkout da Kiwify** — hoje "Quero viver meu PONTO DA VIRADA" e "Quero começar pelo autoconhecimento" só rolam a página. Vão abrir o link de pagamento (você informa o link; até lá fica um link provisório).
-2. **Revisão no celular** — conferir textos, foto e preço em telas pequenas e corrigir o que quebrar.
-3. **Prévia ao compartilhar** — quando o link for enviado no WhatsApp/Instagram, mostrar título, descrição e a imagem do portal.
+## O que muda
+1. **Foto da Êmille (seção "Prazer, sou Êmille Matos")**: trocar a foto atual pela foto nova enviada (blazer bordô, fundo colorido), sem nenhum filtro, recorte artificial ou texto por cima. A foto fica natural, como foi tirada, com enquadramento centrado no rosto.
+2. **Imagem da Bússola 2027**: substituir a imagem atual, que parece artificial, por uma nova foto realista de uma bússola dourada de verdade sobre tecido ou madeira em tom bordô, luz natural suave, sem nenhuma escrita na imagem.
+3. **Imagem do topo (mulher caminhando ao portal)**: garantir que não tem escrita sobre ela — remover a legenda "UM NOVO OLHAR / COMEÇA EM VOCÊ" que fica em cima da imagem.
 
 ## Detalhes técnicos
-- Trocar `href="#proximo-passo"` e o CTA final por constante `CHECKOUT_URL` com `target="_blank" rel="noopener"`.
-- Adicionar `og:image`/`twitter:image` com URL absoluta do site publicado e `twitter:card`.
-- Verificar via Playwright em 390px de largura.
+- Foto nova enviada sobe como asset (lovable-assets) e substitui `/emille-matos-original.jpg` em `src/routes/index.tsx`; o arquivo antigo de 20 MB sai de `public/`.
+- Nova imagem da bússola gerada com estilo fotográfico (sem texto), salva como asset, substituindo `/bussola-2027.png`.
+- Remover `.pv-portal-caption` do JSX.
+- Nenhuma mudança de texto, preço ou layout.
